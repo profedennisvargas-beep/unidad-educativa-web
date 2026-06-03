@@ -1,0 +1,300 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    background:#f4f4f4;
+
+    color:#333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+    background:#1e3c72;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+}
+
+/* LOGO */
+
+.logo-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:white;
+}
+
+.logo-img{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+}
+
+/* LINKS */
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:25px;
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+
+    color:#ffd700;
+}
+
+/* =========================
+   CARRUSEL
+========================= */
+
+.carousel{
+
+    position:relative;
+
+    width:100%;
+
+    height:600px;
+
+    overflow:hidden;
+}
+
+/* IMÁGENES */
+
+.carousel-img{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    opacity:0;
+
+    transition:opacity 1s ease-in-out;
+}
+
+/* IMAGEN ACTIVA */
+
+.carousel-img.active{
+
+    opacity:1;
+}
+
+/* BOTONES */
+
+.prev,
+.next{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    background:rgba(0,0,0,0.5);
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    cursor:pointer;
+
+    font-size:25px;
+
+    border-radius:10px;
+
+    z-index:10;
+}
+
+/* POSICIONES */
+
+.prev{
+
+    left:20px;
+}
+
+.next{
+
+    right:20px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    text-align:center;
+
+    padding:80px 20px;
+}
+
+.hero h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+    color:#1e3c72;
+}
+
+.hero p{
+
+    font-size:22px;
+
+    margin-bottom:30px;
+}
+
+.hero button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ffd700;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:bold;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+
+.page-content{
+
+    padding:80px 20px;
+
+    text-align:center;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+.card{
+
+    background:white;
+
+    width:300px;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+    }
+
+    .nav-links{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        margin-top:15px;
+    }
+
+    .hero h1{
+
+        font-size:35px;
+    }
+
+    .hero p{
+
+        font-size:18px;
+    }
+
+    .carousel{
+
+        height:300px;
+    }
+
+    .logo-container h2{
+
+        font-size:18px;
+
+        text-align:center;
+    }
+
+}
